@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChatHistory">
+    <accountData>
+      <list>
+        <AccountData>
+          <accountId value="VXNlcjo4MTcwMDE=" />
+          <chats>
+            <list>
+              <chat>
+                <internalId value="1f25da4b-c564-488c-9c3f-03414b1b26d3" />
+              </chat>
+              <chat>
+                <internalId value="6fe5d3a7-9faf-402f-9047-4e7a2b1f231f" />
+              </chat>
+              <chat>
+                <internalId value="03df2988-2483-47cc-87ab-4272f4124370" />
+              </chat>
+              <chat>
+                <internalId value="4bd07fb3-deb1-401b-adfb-ddc3b58a95de" />
+              </chat>
+              <chat>
+                <internalId value="c36d2c4b-62d9-43be-bdaf-ffcc4116e853" />
+              </chat>
+              <chat>
+                <internalId value="9a970e77-ba32-4fbc-b89a-ed782629ef79" />
+              </chat>
+              <chat>
+                <internalId value="96dd9204-b0da-4044-bc38-1af9fecaccf1" />
+              </chat>
+              <chat>
+                <internalId value="32c718a3-373f-4702-8c1f-7c80964abea2" />
+              </chat>
+              <chat>
+                <internalId value="074431bd-2d61-4b6c-a98f-3d1e1e2081f2" />
+              </chat>
+              <chat>
+                <internalId value="634c8f56-1c2f-462c-b19b-6d8fdab4fa50" />
+              </chat>
+              <chat>
+                <internalId value="b0fd5b8c-d239-4c5c-a37d-772855fd80c2" />
+              </chat>
+              <chat>
+                <internalId value="5716b9fe-880f-4f30-b4b5-eb2ef4bc448c" />
+              </chat>
+              <chat>
+                <internalId value="19395461-5d1b-4fa6-91df-4900c78c3300" />
+              </chat>
+              <chat>
+                <internalId value="409b4ea5-1b5b-43d6-9599-9650796533aa" />
+              </chat>
+              <chat>
+                <internalId value="07e8bdcb-2ae1-44b7-8612-615b431802d9" />
+              </chat>
+              <chat>
+                <internalId value="252a7080-f120-4107-b8f8-984257f0e8d0" />
+              </chat>
+            </list>
+          </chats>
+        </AccountData>
+      </list>
+    </accountData>
+  </component>
+</project>

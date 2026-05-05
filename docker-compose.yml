@@ -1,0 +1,66 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: food-stack-postgres
+    restart: always
+    environment:
+      POSTGRES_USER: mini_food
+      POSTGRES_PASSWORD: mini_food
+      POSTGRES_DB: mini_food
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: food-stack-backend
+    restart: always
+    depends_on:
+      - postgres
+    env_file:
+      - ./backend/.env
+    ports:
+      - "5001:5000"
+    working_dir: /app
+    volumes:
+      - ./backend:/app
+      - /app/node_modules
+    command: npm run start:dev
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+      - CHOKIDAR_INTERVAL=250
+      - WATCHPACK_POLLING=true
+      - WATCHPACK_POLLING_INTERVAL=250
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: food-stack-frontend
+    restart: always
+    depends_on:
+      - backend
+    env_file:
+      - ./frontend/.env.local
+    ports:
+      - "3000:3000"
+    working_dir: /app
+    volumes:
+      - ./frontend:/app
+      - frontend_node_modules:/app/node_modules
+      - frontend_next:/app/.next
+    command: npm run dev -- --hostname 0.0.0.0 --webpack
+    environment:
+      - CHOKIDAR_USEPOLLING=true
+      - CHOKIDAR_INTERVAL=250
+      - WATCHPACK_POLLING=true
+      - WATCHPACK_POLLING_INTERVAL=250
+      - DOCKER=true
+
+volumes:
+  postgres_data:
+  frontend_node_modules:
+  frontend_next:
